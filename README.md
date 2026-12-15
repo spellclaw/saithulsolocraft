@@ -1,2 +1,16 @@
 # saithulsolocraft
-A collection of addons for the Solocraft server
+A collection of addons for the SoloCraft server (Classic 1.14), by Saithul.
+
+**Install:** download an addon's zip and extract it into `_classic_era_\Interface\AddOns`.
+
+| Addon | What it does |
+|---|---|
+| AutoBuffGlow | Makes action bar buttons glow when a class buff is missing, with an optional alert sound. |
+| AutoGraySell | Adds a "Sell Grays" button to the vendor window that sells all gray items. |
+| FlightPathFilter | Shows which flight paths you've discovered on the flight map. A green "!" marks flight masters you haven't visited yet: on the minimap, on zone maps, and over the head of the one you target. |
+| IgnoreAccountWide | Shares your ignore list across every character on your account. |
+| JunkMaster | Lets you mark items in your bags as junk and sell them all with one click at a vendor. |
+| NPCGossipFix | Replaces a known broken NPC gossip line with dialogue that fits the NPC. |
+| QuestLevels | Shows each quest's level in the quest log. |
+| VendorValue | Shows an item's vendor sell price in its tooltip. |
+| XPxDisplay | Shows your SoloCraft XP rate on the XP bar; click the bar to toggle `.blizzlike`. |
