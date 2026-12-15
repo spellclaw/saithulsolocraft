@@ -7,7 +7,7 @@ A collection of addons for the SoloCraft server (Classic 1.14), by Saithul.
 |---|---|
 | AutoBuffGlow | Makes action bar buttons glow when a class buff is missing, with an optional alert sound. |
 | AutoGraySell | Adds a "Sell Grays" button to the vendor window that sells all gray items. |
-| FlightPathFilter | Shows which flight paths you've discovered on the flight map. A green "!" marks flight masters you haven't visited yet: on the minimap, on zone maps, and over the head of the one you target. |
+| FlightPathFilter | Fades the flight paths you haven't discovered on the flight map. A green "!" marks undiscovered flight masters on the minimap, on zone maps, and over the head of the one you target; talk to one to discover it. |
 | IgnoreAccountWide | Shares your ignore list across every character on your account. |
 | JunkMaster | Lets you mark items in your bags as junk and sell them all with one click at a vendor. |
 | NPCGossipFix | Replaces a known broken NPC gossip line with dialogue that fits the NPC. |
