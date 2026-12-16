@@ -6,7 +6,7 @@ A collection of addons for the SoloCraft server (Classic 1.14), by Saithul.
 **VarimathrasSizeScale installs differently:**
 1. Extract it into your game folder (the one with `Play SoloCraft.bat`), **not** into `AddOns`.
 2. Close WoW, open the new `VarimathrasSizeScale` folder and double-click `Install.bat`. If Windows asks whether to run it, click **Run** (or **More info** > **Run anyway**). If it offers to close HermesProxy, press **Y**.
-3. Start "Play SoloCraft" as usual. "Varimathras Size Scale" now shows in the AddOns list; hover over it to see whether it's installed.
+3. Start "Play SoloCraft" as usual. "VarimathrasSizeScale" now shows in the AddOns list; hover over it to see whether it's installed.
 
 | Addon | What it does |
 |---|---|
