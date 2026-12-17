@@ -17,6 +17,7 @@ A collection of addons for the SoloCraft server (Classic 1.14), by Saithul.
 | JunkMaster | Lets you mark items in your bags as junk and sell them all with one click at a vendor. |
 | NPCGossipFix | Replaces a known broken NPC gossip line with dialogue that fits the NPC. |
 | QuestLevels | Shows each quest's level in the quest log. |
+| RingMenuFix | Makes the [RingMenu](https://www.curseforge.com/wow/addons/ringmenu) addon remember the key binding you give it (you need RingMenu too). If you set a key before installing this, set it once more. |
 | ShiftActionBar2 | Hold Shift to show action bar page 2 on your main bar; Shift + a main-bar key uses that page-2 button. |
 | VarimathrasSizeScale | Fixes 31 NPCs that SoloCraft draws at the wrong size, such as Varimathras, Maexxna and Drek'Thar. Visual only: reach and abilities don't change. |
 | VendorValue | Shows an item's vendor sell price in its tooltip. |
