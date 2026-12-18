@@ -22,3 +22,17 @@ A collection of addons for the SoloCraft server (Classic 1.14), by Saithul.
 | VarimathrasSizeScale | Fixes 31 NPCs that SoloCraft draws at the wrong size, such as Varimathras, Maexxna and Drek'Thar. Visual only: reach and abilities don't change. |
 | VendorValue | Shows an item's vendor sell price in its tooltip. |
 | XPxDisplay | Shows your SoloCraft XP rate on the XP bar; click the bar to toggle `.blizzlike`. |
+
+**NPCs saying the wrong thing?** (like the fisherman greeting on a guard) HermesProxy gives some NPC texts new ID numbers each time it starts, but WoW reuses the text it saved under each number last time, so NPCs can show each other's lines. NPCGossipFix covers the most common one. To fix them all, clear WoW's saved NPC texts before you play:
+- **Every launch, automatically:** right-click `SoloCraft\SoloCraft.bat` in your game folder and choose **Edit in Notepad** (or **Open with** > **Notepad**). Paste these lines just above the line `cd %mainfolder%`, then save.
+  ```bat
+  rem Clear WoW's saved NPC texts before each launch (skipped while WoW is running), so NPCs don't show each other's lines.
+  tasklist /FI "IMAGENAME eq WowClassic.exe" 2>NUL | find /I "WowClassic.exe">NUL
+  if not "%ERRORLEVEL%"=="0" (
+  del /Q "%gamefolder%\_classic_era_\Cache\ADB\enUS\DBCache.bin" 2>NUL
+  del /Q "%gamefolder%\_classic_era_\Cache\WDB\enUS\npccache.wdb" 2>NUL
+  )
+  ```
+- **By hand:** close WoW, then delete these two files in your game folder before you play. WoW rebuilds them.
+  - `_classic_era_\Cache\ADB\enUS\DBCache.bin`
+  - `_classic_era_\Cache\WDB\enUS\npccache.wdb`
